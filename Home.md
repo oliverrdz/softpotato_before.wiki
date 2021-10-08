@@ -1,4 +1,4 @@
-# Welcome to the softpotato wiki! (The pypi version)
+# Welcome to the softpotato wiki! (The PyPi version)
 
 ***
 
