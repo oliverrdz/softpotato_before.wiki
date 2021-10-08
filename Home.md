@@ -29,5 +29,5 @@ tech = sp.technique.Sweep()
 # Calculate LSV:
 i = disc.LSV(tech.E)
 # Plot:
-sp.plotting.plot(tech.E, i*1e9, '$E$ / V', '$i$ / nA')
+sp.plotting.plot(tech.E, i*1e9, '$E$ / V', '$i$ / nA', show=True)
 ```
