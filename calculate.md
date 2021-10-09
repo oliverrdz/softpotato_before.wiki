@@ -38,7 +38,30 @@ Example:
 i_RS = macro.RandlesSevcik(sr)
 ```
 
-# sp.calculate.Microdisc()
+# softpotato.calculate.Microdisc(a=5e-4, n=1, DO=1e-5, DR=1e-5, CR=1e-5, E0=0, k0=1e8, alpha=0.5, T=298, noise=0)
+Calculates typical equations assuming hemispherical diffusion.
+
+Parameters:
+* a : *float*, [cm], electrode radius
+* n : *int*, number of electrons
+* DO : *float*, [cm2/s], diffusion coefficient of O
+* DR : *float*, [cm2/s], diffusion coefficient of R
+* CR : *float*, [mol/cm3], bulk concentration of R
+* E0 : *float*, [V], formal potential
+* k0 : *float*, [cm/s], standard rate constant
+* alpha : *float*, transfer coefficient
+* T : *float*, [K], temperature
+* noise : *float*, [A], magnitude of random normal noise
+Returns:
+* iLim : instance, *float*, [A], limiting current
+
+Example:
+```python
+import softpotato as sp
+ume = sp.calculate.MicroDisc
+iLim = ume.iLim
+```
+
 ## LSV()
 ## CA()
 ## fun()
