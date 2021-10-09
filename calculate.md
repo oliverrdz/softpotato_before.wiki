@@ -1,4 +1,4 @@
-# softpotato.calculate.Macro(*n=1, A=1, CR=1e-6, DR=1e-5, T=298*)
+# Macro(*n=1, A=1, CR=1e-6, DR=1e-5, T=298*)
 Calculates typical equations assuming planar diffusion.
 
 Parameters:
@@ -40,7 +40,7 @@ Example:
 i_RS = macro.RandlesSevcik(sr)
 ```
 
-# softpotato.calculate.MicroDisc(a=5e-4, n=1, DO=1e-5, DR=1e-5, CR=1e-6, E0=0, k0=1e8, alpha=0.5, T=298, noise=0)
+# MicroDisc(a=5e-4, n=1, DO=1e-5, DR=1e-5, CR=1e-6, E0=0, k0=1e8, alpha=0.5, T=298, noise=0)
 Calculates typical equations assuming hemispherical diffusion.
 
 Parameters:
