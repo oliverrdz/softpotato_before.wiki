@@ -3,7 +3,7 @@ Calculates typical equations assuming planar diffusion.
 
 
 Parameters:
-* n : *int*, number of electrons
+* n : *float*, number of electrons
 * A : *float*, [cm2], electrode area
 * CR : *float*, [mol/cm3], bulk concentration of R 
 * DR : *float*, [cm2/s], bulk concentration of O 
@@ -52,7 +52,7 @@ Calculates typical equations assuming hemispherical diffusion.
 
 Parameters:
 * a : *float*, [cm], electrode radius
-* n : *int*, number of electrons
+* n : *float*, number of electrons
 * DO : *float*, [cm2/s], diffusion coefficient of O
 * DR : *float*, [cm2/s], diffusion coefficient of R
 * CR : *float*, [mol/cm3], bulk concentration of R
