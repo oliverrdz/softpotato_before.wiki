@@ -65,7 +65,7 @@ ume = sp.calculate.MicroDisc
 iLim = ume.iLim
 ```
 
-## LSV()
+## ume.LSV(E)
 Calculates the current using the equation reported by Oldham and Zoski:
 
 [1] Keith B.Oldham and Cynthia G.Zoski. *Comparison of voltammetric steady states at hemispherical and disc microelectrodes*, Journal of Electroanalytical Chemistry and Interfacial Electrochemistry, Volume 256, Issue 1, 25 November 1988, Pages 11-19. DOI: [https://doi.org/10.1016/0022-0728(88)85002-2](https://doi.org/10.1016/0022-0728(88)85002-2).
@@ -76,7 +76,13 @@ Parameters:
 Returns:
 * out : *numpy_array*, [A], current calculated according to [1]
 
-## CA()
+Example:
+```python
+tech_lsv = sp.technique.Sweep()
+i_lsv = ume.LSV(tech_lsv.E)
+```
+
+## ume.CA(t, Es=1)
 Calculates the current using the equation reported by Perry, Al Shandoudi and Denuault:
 
 [2] Samuel C. Perry, Laila M. Al Shandoudi, and Guy Denuault. *Sampled-Current Voltammetry at Microdisk Electrodes: Kinetic Information from Pseudo Steady State Voltammograms*, Analytical Chemistry, 2014, 86 (19), 9917-9923. DOI: [https://doi.org/10.1021/ac502645e](https://doi.org/10.1021/ac502645e).
@@ -87,3 +93,9 @@ Parameters:
 
 Returns:
 * out : *numpy_array*, [A], current calculated according to [2]
+
+Example:
+```python
+tech_ca = sp.technique.Step()
+i_ca = ume.CA(tech_ca.t, Es=1)
+```
