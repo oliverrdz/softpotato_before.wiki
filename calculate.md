@@ -1,4 +1,3 @@
-# softpotato.calculate.Macro
 ## softpotato.calculate.Macro(*n=1, A=1, CR=1e-6, DR=1e-5, T=298*)
 Calculates typical equations assuming planar diffusion.
 
