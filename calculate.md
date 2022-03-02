@@ -49,8 +49,11 @@ Example:
 i_RS = macro.RandlesSevcik(sr)
 ```
 
-# MicroDisc(a=5e-4, n=1, DO=1e-5, DR=1e-5, CR=1e-6, E0=0, k0=1e8, alpha=0.5, T=298, noise=0)
+# MicroDisc
+
 Calculates typical equations assuming hemispherical diffusion.
+
+Microdisc(*a=5e-4, n=1, DO=1e-5, DR=1e-5, CR=1e-6, E0=0, k0=1e8, alpha=0.5, T=298, noise=0*)
 
 Parameters:
 * a : *float*, [cm], electrode radius
