@@ -39,21 +39,6 @@ For more help, browse through this wiki or checkout the [Jupyter notebook exampl
 # Contributions
 Ideas, help, bugs, etc. Will be appreciated. If you can code in Python, please consider contributing with your bug fixes or new ideas via a pull request, if not, please consider starting an issue so I can keep track of the things that are needed and eventually make the changes myself. You can also contact me through [Twitter](https://twitter.com/ol1v3r).
 
-If you use it in any academic work, please consider citing this project so more people can use it.
+If you use it in any academic work, please consider citing this project so more people can use it. Preprint available at [ChemRxiv](https://chemrxiv.org/engage/chemrxiv/article-details/635c42f7cf6de97b4726accf).
 
-Bibtex:
-```tex
-@software{Rodriguez_Soft_Potato_an_2020,
-author = {Rodriguez, Oliver},
-month = {4},
-title = {{Soft Potato: an open source electrochemistry toolkit}},
-url = {https://github.com/oliverrdz/SoftPotato},
-version = {2.0},
-year = {2020}
-}
-```
 
-APA:
-```
-Rodriguez, O. (2020). Soft Potato: an open source electrochemistry toolkit (Version 2.0) [Computer software]. https://github.com/oliverrdz/SoftPotato
-```
