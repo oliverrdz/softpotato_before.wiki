@@ -1,11 +1,11 @@
 # Welcome!
 
 ## NOTE!
-This wiki is not updated yet. Please bear with me.
+This wiki is not updated yet. In the meantime, visit [Soft Potato](https://softpotato.xyz/).
 
 ***
 
-Thank you for your interest in [Soft Potato](https://oliverrdz.xyz/soft-potato)! The goal is to have a python library that compiles typical electrochemistry equations and simulations so that people don't need to program them themselves. Eventually, the [Desktop application](https://oliverrdz.xyz/soft-potato), already in its version 2.0, will be just a wrapper of the library. At the moment they will be two independent projects until I end up with a logic that makes sense. I don't use Conda but if people are interested, I will try to push softpotato there as well. Let me know!
+Thank you for your interest in [Soft Potato](https://softpotato.xyz/)! The goal is to have a python library that compiles typical electrochemistry equations and simulations so that people don't need to program them themselves. Eventually, the [Desktop application](https://oliverrdz.xyz/soft-potato), already in its version 2.0, will be just a wrapper of the library. At the moment they will be two independent projects until I end up with a logic that makes sense. I don't use Conda but if people are interested, I will try to push softpotato there as well. Let me know!
 
 # Installation
 ```python
